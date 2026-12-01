@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Forecast",
+  "description": "Interactive predictive analytics workbench for historical data cleaning, regression and time-series modeling, accuracy evaluation, and trend forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
